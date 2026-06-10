@@ -1,0 +1,6 @@
+{
+  "name": "Arquiteto AI PRO",
+  "description": "Plataforma SaaS de arquitetura residencial de alto padrão com IA para criação de plantas 2D/3D, fachadas, interiores, orçamento e PDF executivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
